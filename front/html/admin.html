@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>АдминПанель</title>
+    <link rel="stylesheet" href="/css/reset.css">
+    <link rel="stylesheet" href="/css/style.css">
+</head>
+<body>
+    <header class="header">
+        <div class="container">
+            <a href="index.html" class="logo">
+                <img src="/images/logo.svg" alt="logo">
+            </a>
+            <nav class="navigation">
+                <ul class="menu">
+                    <li><a href="index.html">главная</a></li>
+                    <li><a href="competencies.html">Компетенции</a></li>
+                    <li><a href="participants.html">Участники</a></li>
+                    <li><a href="admin.html" class="active">Админ</a></li>
+                </ul>
+            </nav>
+            <div class="reg__btns">
+                <button class="reg">Выйти</button>
+            </div>
+        </div>
+    </header>
+
+    <main>
+        <div class="admin">
+            <h1 class="center__text">Панель администратора</h1>
+
+            <!-- Форма добавления компетенции -->
+            <section class="admin__add-competency">
+                <div class="admin__container">
+                    <h2 class="admin__title">Добавить новую компетенцию</h2>
+                    <form class="admin__form">
+                        <div class="admin__form-group">
+                            <label for="competency-name">Название компетенции *</label>
+                            <input type="text" id="competency-name" required placeholder="Например: Разработка мобильных приложений">
+                        </div>
+
+                        <div class="admin__form-group">
+                            <label for="competency-desc">Краткое описание</label>
+                            <textarea id="competency-desc" rows="4" placeholder="Опишите основные навыки и требования..."></textarea>
+                        </div>
+
+                        <div class="admin__form-group">
+                            <label for="competency-task">Загрузка файла с заданием</label>
+                            <input type="file" id="competency-task" accept=".pdf,.doc,.docx,.txt">
+                            <span class="admin__file-hint">Поддерживаемые форматы: PDF, DOC, DOCX, TXT</span>
+                        </div>
+
+                        <button type="submit" class="admin__submit-btn">Добавить</button>
+                    </form>
+                </div>
+            </section>
+
+        
+            <section class="admin__competencies-list">
+                <div class="admin__container">
+                    <h2 class="admin__title">Существующие компетенции</h2>
+                    <div class="admin__cards">
+                        
+                        <div class="admin__card">
+                            <div class="admin__card-header">
+                                <h3 class="admin__card-title">Веб-дизайн</h3>
+                                <button class="admin__delete-btn">Удалить</button>
+                            </div>
+                            <p class="admin__card-desc">разработка макетов сайтов, создание пользовательских интерфейсов.</p>
+                            <div class="admin__card-task">
+                                <span class="admin__card-label">Задание:</span>
+                                <a href="#" class="admin__file-link">Задание.pdf</a>
+                            </div>
+                        </div>
+
+                       
+                        <div class="admin__card">
+                            <div class="admin__card-header">
+                                <h3 class="admin__card-title">Программирование на Python</h3>
+                                <button class="admin__delete-btn">Удалить</button>
+                            </div>
+                            <p class="admin__card-desc">написание скриптов, работа с данными.</p>
+                            <div class="admin__card-task">
+                                <span class="admin__card-label">Задание:</span>
+                                <a href="#" class="admin__file-link">Задание.pdf</a>
+                            </div>
+                        </div>
+
+                        
+                        <div class="admin__card">
+                            <div class="admin__card-header">
+                                <h3 class="admin__card-title">Сетевое администрирование</h3>
+                                <button class="admin__delete-btn">Удалить</button>
+                            </div>
+                            <p class="admin__card-desc">настройка сетевого оборудования, обеспечение безопасности.</p>
+                            <div class="admin__card-task">
+                                <span class="admin__card-label">Задание:</span>
+                                <a href="#" class="admin__file-link">Задание.pdf</a>
+                            </div>
+                        </div>
+
+                        
+                        <div class="admin__card">
+                            <div class="admin__card-header">
+                                <h3 class="admin__card-title">Графический дизайн</h3>
+                                <button class="admin__delete-btn">Удалить</button>
+                            </div>
+                            <p class="admin__card-desc">создание логотипов, иллюстраций, полиграфической продукции.</p>
+                            <div class="admin__card-task">
+                                <span class="admin__card-label">Задание:</span>
+                                <a href="#" class="admin__file-link">Задание.pdf</a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+        </div>
+    </main>
+
+    <footer class="footer">
+        <div class="footer__container">
+            <div class="footer__menu">
+                <ul class="footer__menu-list">
+                    <li><a href="index.html">главная</a></li>
+                    <li><a href="competencies.html">Компетенции</a></li>
+                    <li><a href="participants.html">Участники</a></li>
+                    <li><a href="admin.html">Админ</a></li>
+                </ul>
+            </div>
+            <div class="footer__contacts">
+                <p>+7 (123) 456-78-90</p>
+                <p>festival@example.ru</p>
+            </div>
+            <div class="footer__social">
+                <a href="#"><img src="/images/Vk SVG Icon.svg" alt="вк"></a>
+                <a href="#"><img src="/images/youtube.svg" alt="ютуб"></a>
+                <a href="#"><img src="/images/instagram.svg" alt="инст"></a>
+            </div>
+        </div>
+    </footer>
+</body>
+</html>

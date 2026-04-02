@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Личный кабинет</title>
+    <link rel="stylesheet" href="/css/reset.css">
+    <link rel="stylesheet" href="/css/style.css">
+</head>
+<body>
+    <header class="header">
+        <div class="container">
+            <a href="index.html" class="logo">
+                <img src="/images/logo.svg" alt="logo">
+            </a>
+            <nav class="navigation">
+                <ul class="menu">
+                    <li><a href="index.html">главная</a></li>
+                    <li><a href="competencies.html">Компетенции</a></li>
+                    <li><a href="participants.html">Участники</a></li>
+                    <li><a href="profile.html" >Профиль</a></li>
+                </ul>
+            </nav>
+            <div class="reg__btns">
+                <button class="reg">Выйти</button>
+            </div>
+        </div>
+    </header>
+
+    <main>
+        <div class="profile">
+            <div class="profile__header">
+                <h1 class="center__text">Личный кабинет</h1>
+                <p class="profile__greeting">Здравствуйте, Иван Иванов</p>
+            </div>
+
+        
+            <section class="profile__search">
+                <div class="profile__container">
+                    <h2 class="profile__title">Поиск компетенции</h2>
+                    <div class="profile__search-box">
+                        <input type="text" class="profile__search-input" placeholder="Введите ключевые слова (например: веб, python, дизайн)">
+                        <button class="profile__search-btn">Поиск</button>
+                    </div>
+                </div>
+            </section>
+
+            
+            <section class="profile__application">
+                <div class="profile__container">
+                    <h2 class="profile__title">Подать заявку</h2>
+                    <div class="profile__application-box">
+                        <select class="profile__competency-select">
+                            <option value="">Выберите компетенцию</option>
+                            <option value="web">Веб-дизайн</option>
+                            <option value="python">Программирование на Python</option>
+                            <option value="network">Сетевое администрирование</option>
+                            <option value="graphic">Графический дизайн</option>
+                            <option value="data">Анализ данных</option>
+                        </select>
+                        <button class="profile__submit-btn">Подать заявку</button>
+                    </div>
+                </div>
+            </section>
+
+            
+            <section class="profile__applications-list">
+                <div class="profile__container">
+                    <h2 class="profile__title">Мои заявки</h2>
+                    <div class="profile__cards">
+                        <div class="profile__card">
+                            <div class="profile__card-header">
+                                <h3 class="profile__card-competency">Веб-дизайн</h3>
+                                <span class="status status-pending">Рассматривается</span>
+                            </div>
+                            <div class="profile__card-date">
+                                <span class="profile__card-label">Дата подачи:</span>
+                                <span>15 марта 2024</span>
+                            </div>
+                        </div>
+
+                        
+                        <div class="profile__card">
+                            <div class="profile__card-header">
+                                <h3 class="profile__card-competency">Программирование на Python</h3>
+                                <span class="status status-approved">Одобрено</span>
+                            </div>
+                            <div class="profile__card-date">
+                                <span class="profile__card-label">Дата подачи:</span>
+                                <span>10 марта 2024</span>
+                            </div>
+                        </div>
+
+                        
+                        <div class="profile__card">
+                            <div class="profile__card-header">
+                                <h3 class="profile__card-competency">Графический дизайн</h3>
+                                <span class="status status-rejected">Отклонено</span>
+                            </div>
+                            <div class="profile__card-date">
+                                <span class="profile__card-label">Дата подачи:</span>
+                                <span>1 марта 2024</span>
+                            </div>
+                        </div>
+
+                        
+                        <div class="profile__card">
+                            <div class="profile__card-header">
+                                <h3 class="profile__card-competency">Сетевое администрирование</h3>
+                                <span class="status status-pending">Рассматривается</span>
+                            </div>
+                            <div class="profile__card-date">
+                                <span class="profile__card-label">Дата подачи:</span>
+                                <span>25 февраля 2024</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+        </div>
+    </main>
+
+    <footer class="footer">
+        <div class="footer__container">
+            <div class="footer__menu">
+                <ul class="footer__menu-list">
+                    <li><a href="index.html">главная</a></li>
+                    <li><a href="competencies.html">Компетенции</a></li>
+                    <li><a href="participants.html">Участники</a></li>
+                    <li><a href="profile.html">Профиль</a></li>
+                </ul>
+            </div>
+            <div class="footer__contacts">
+                <p>+7 (123) 456-78-90</p>
+                <p>festival@example.ru</p>
+            </div>
+            <div class="footer__social">
+                <a href="#"><img src="/images/Vk SVG Icon.svg" alt="вк"></a>
+                <a href="#"><img src="/images/youtube.svg" alt="ютуб"></a>
+                <a href="#"><img src="/images/instagram.svg" alt="инст"></a>
+            </div>
+        </div>
+    </footer>
+</body>
+</html>
